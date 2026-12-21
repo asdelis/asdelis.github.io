@@ -3,44 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Portfolio</title>
+    <title>Andrew Delis — Analytics</title>
+    <meta name="description" content="Andrew Delis is an analyst working across distribution strategy, credit risk, marketing experimentation, and media. Selected projects and write-ups.">
+    <meta name="author" content="Andrew Delis">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <!-- Left Side - Static Profile -->
-        <div class="left-side">
-            <div class="profile">
-                <img src="assets/li_pic.jpeg" alt="Andrew Delis" class="profile-photo">
-                <h1>Andrew Delis</h1>
+    <header class="site-header">
+        <a class="wordmark" href="#top">Andrew Delis</a>
+        <nav class="site-nav" aria-label="Primary">
+            <a href="#work">Work</a>
+            <a href="https://www.linkedin.com/in/andrewdelis" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/asdelis" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <img src="assets/new_li_pic.jpg" alt="Andrew Delis" class="portrait" width="640" height="800">
+            <div class="hero-copy">
+                <p class="eyebrow">Analytics</p>
+                <h1>Work that turns messy data into a decision.</h1>
                 <p class="bio">
-                    I have a diverse work history that has required me learn how to adapt to different industry customs. 
-                    My experience has taught me that there are many ways to be additive and useful. 
-                    I am personally passionate about storytelling, data, and quality.
+                    My work history spans different industries, and each one has asked me to learn its customs quickly. That range taught me there are many ways to be useful. I care about storytelling, data, and quality.
                 </p>
-                <div class="links">
-                    <a href="https://www.linkedin.com/in/andrewdelis" target="_blank">LinkedIn</a>
-                    <a href="https://github.com/asdelis" target="_blank">GitHub</a>
+            </div>
+        </section>
+
+        <section id="work" class="work">
+            <div class="section-head">
+                <h2>Selected work</h2>
+                <p>Distribution strategy, credit risk, marketing experiments, and a look at what made television popular in 2024.</p>
+            </div>
+
+            <div id="content">
+                <div class="project-grid">
+                    <article class="project-card">
+                        <button type="button" data-project="project1">
+                            <span class="card-kicker">MSBA capstone</span>
+                            <h3>Swire Coca-Cola distribution</h3>
+                            <p>A set of rules for which customers to keep in-house and which to outsource, built from clustering and prediction models. Estimated savings of about $770K.</p>
+                            <span class="card-action">Read the write-up</span>
+                        </button>
+                    </article>
+                    <article class="project-card">
+                        <button type="button" data-project="project2">
+                            <span class="card-kicker">Kaggle competition</span>
+                            <h3>Home Credit repayment</h3>
+                            <p>Predicting whether a client can repay a loan. Compared a decision tree, PCA, and a neural net on a large, imperfect dataset.</p>
+                            <span class="card-action">Read the write-up</span>
+                        </button>
+                    </article>
+                    <article class="project-card">
+                        <button type="button" data-project="project3">
+                            <span class="card-kicker">Coursework</span>
+                            <h3>Six marketing analytics cases</h3>
+                            <p>Experiment design through causal inference: A/B tests, uplift modeling, difference-in-differences, and synthetic control.</p>
+                            <span class="card-action">Read the write-up</span>
+                        </button>
+                    </article>
+                    <article class="project-card">
+                        <button type="button" data-project="project4">
+                            <span class="card-kicker">Independent analysis</span>
+                            <h3>TV show popularity</h3>
+                            <p>What drove show popularity in 2024. Penalized regression, clustering, and PCA pointed to genre and audience as the strongest signals.</p>
+                            <span class="card-action">Read the write-up</span>
+                        </button>
+                    </article>
                 </div>
             </div>
-        </div>
-        
-        <!-- Right Side - Dynamic Content -->
-        <div class="right-side">
-            <div id="content">
-                <h2>My Projects</h2>
-                <nav class="project-nav">
-                    <ul>
-                        <li><a href="#" onclick="loadProject('project1')">Swire Coca-Cola MSBA Capstone Project</a></li>
-                        <li><a href="#" onclick="loadProject('project2')">Home Credit Kaggle Case Competition</a></li>
-                        <li><a href="#" onclick="loadProject('project3')">Six Marketing Focused Data Analysis Cases</a></li>
-                        <li><a href="#" onclick="loadProject('project4')">TV Show Popularity Analyis</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </div>
-    </div>
-    
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Andrew Delis</p>
+        <p>
+            <a href="https://www.linkedin.com/in/andrewdelis" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/asdelis" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </p>
+    </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
